@@ -1,14 +1,8 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
-
 # Lifeless Detector
 
 A website built with Google AI Studio to detect deepfakes and AI-generated slop content.
 
 **🌐 Live Website:** https://lifeless-detector.ai.studio/
-
-View your app in AI Studio: https://ai.studio/apps/d3bda871-2eaa-4e05-af34-3b206a3badde
 
 ## Run Locally
 
