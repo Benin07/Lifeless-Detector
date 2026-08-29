@@ -1,6 +1,16 @@
 # Lifeless Detector
- 
-This contains everything you need to run your app locally.
+
 A website built with Google AI Studio to detect deepfakes and AI-generated slop content.
- 
+
 **🌐 Live Website:** https://lifeless-detector.ai.studio/
+
+## Run Locally
+
+**Prerequisites:**  Node.js
+
+
+1. Install dependencies:
+   `npm install`
+2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
+3. Run the app:
+   `npm run dev`
