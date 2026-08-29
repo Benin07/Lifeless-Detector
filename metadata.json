@@ -1,0 +1,8 @@
+{
+  "name": "Lifeless Detector",
+  "description": "Analysis interface for deepfake and AI-generated image/video detection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
